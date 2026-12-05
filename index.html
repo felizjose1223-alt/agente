@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Agente Gemini, tu asistente inteligente con inteligencia artificial.">
+
+    <title>Agente Gemini</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Barra lateral -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <div class="logo-icon">✦</div>
+                <h2>Agente Gemini</h2>
+            </div>
+
+            <button class="new-chat" id="new-chat">
+                + Nuevo chat
+            </button>
+
+            <div class="sidebar-footer">
+                <p>Agente Gemini</p>
+                <span>Asistente inteligente</span>
+            </div>
+
+        </aside>
+
+        <!-- Contenido principal -->
+        <main class="main-content">
+
+            <header class="top-bar">
+                <h3>Asistente IA</h3>
+                <div class="status">
+                    <span class="status-dot"></span>
+                    En línea
+                </div>
+            </header>
+
+            <!-- Área del chat -->
+            <section class="chat-area" id="chat-area">
+
+                <div class="welcome-screen" id="welcome-screen">
+
+                    <div class="welcome-icon">✦</div>
+
+                    <h1>¿En qué puedo ayudarte?</h1>
+
+                    <p>
+                        Soy Agente Gemini, tu asistente de inteligencia artificial.
+                        Pregúntame lo que quieras.
+                    </p>
+
+                </div>
+
+                <div class="messages" id="messages"></div>
+
+            </section>
+
+            <!-- Entrada de mensajes -->
+            <footer class="chat-footer">
+
+                <form class="message-form" id="message-form">
+
+                    <textarea
+                        id="message-input"
+                        placeholder="Escribe tu mensaje..."
+                        rows="1"
+                    ></textarea>
+
+                    <button type="submit" id="send-button" aria-label="Enviar mensaje">
+                        ↑
+                    </button>
+
+                </form>
+
+                <p class="disclaimer">
+                    Agente Gemini puede cometer errores.
+                    Verifica la información importante.
+                </p>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
